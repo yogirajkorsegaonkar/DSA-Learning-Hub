@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Module 07: Searching and Sorting Foundations</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.7 Arial,sans-serif;background:#f4f7fb;color:#263238}header,footer{background:#17365d;color:white;padding:18px 5%}header a{color:white}.wrap{max-width:1050px;width:90%;margin:28px auto}.hero{background:linear-gradient(135deg,#17365d,#2874a6);color:white;padding:28px;border-radius:12px}.card{background:white;padding:23px;border-radius:10px;margin:18px 0;box-shadow:0 3px 12px #0001}h2{color:#17365d;border-bottom:2px solid #2874a6;padding-bottom:7px}h3{color:#2874a6}pre{background:#17212b;color:#eef5fc;padding:16px;border-radius:8px;overflow:auto;white-space:pre-wrap}.out{background:#eef5fc;color:#17212b}nav a{display:inline-block;margin:5px;padding:6px 10px;background:#e5eff8;border-radius:16px;color:#17365d;text-decoration:none}.note{background:#fff8e8;padding:12px;border-left:4px solid #d59b2b}li{margin:7px 0}small{color:#596b7a}@media(max-width:600px){.wrap{width:94%}.card{padding:17px}}</style></head><body><header><b>DSA Learning Hub</b> | <a href="index.html">All Modules</a></header><main class="wrap"><section class="hero"><small>PYTHON LEARNING MODULE 07 / 10</small><h1>Searching and Sorting Foundations</h1><p>Linear search, binary search and introductory sorting concepts</p><p><b>Related laboratory work:</b> Labs 3, 9, 10</p></section><nav><a href="#notes">Concepts</a><a href="#examples">Code examples</a><a href="#mistakes">Common mistakes</a><a href="#practice">Practice</a></nav><section class="card" id="notes"><h2>Explanation and Notes</h2><h3>Searching and sorting</h3><p>Searching finds a target. Sorting arranges values in an order.</p><h3>Linear search</h3><p>Checks values one by one and works even when data is unsorted. Worst-case time is O(n).</p><h3>Binary search</h3><p>Repeatedly halves a sorted search range. It requires sorted data and takes O(log n) comparisons.</p><h3>Sorting concepts</h3><p>Selection sort selects the next smallest value; bubble sort compares adjacent values and swaps out-of-order pairs. Both basic forms are O(n²).</p></section><section class="card" id="examples"><h2>Illustrative Python Code</h2><p>Predict the output, then run each short example in a Python editor.</p><h3>Linear search</h3><pre><code>values = [14, 8, 21, 5, 17]
+target = 21
+position = -1
+for index in range(len(values)):
+    if values[index] == target:
+        position = index
+        break
+print(position)</code></pre><p><b>Sample output</b></p><pre class="out">2</pre><h3>Binary search</h3><pre><code>values = [5, 8, 14, 17, 21, 29]
+target = 17
+low, high = 0, len(values) - 1
+position = -1
+while low &lt;= high:
+    middle = (low + high) // 2
+    if values[middle] == target:
+        position = middle
+        break
+    elif target &lt; values[middle]:
+        high = middle - 1
+    else:
+        low = middle + 1
+print(position)</code></pre><p><b>Sample output</b></p><pre class="out">3</pre><h3>Built-in sorting for exploration</h3><pre><code>percentages = [68, 91, 74, 83]
+percentages.sort()
+print(percentages)</code></pre><p><b>Sample output</b></p><pre class="out">[68, 74, 83, 91]</pre></section><section class="card" id="mistakes"><h2>Common Mistakes to Avoid</h2><ul><li>Check indentation and spelling of Python keywords.</li><li>Remember that input() returns a string; convert it before numerical calculations.</li><li>Test empty collections and boundary cases.</li><li>Read the error message and inspect the indicated line.</li><li>Binary search is valid only when the data is sorted.</li></ul><p class="note"><b>Study tip:</b> Trace each example manually with a small input before running it.</p></section><section class="card" id="practice"><h2>Practice Exercises</h2><p>These exercises develop prerequisite skills; they are not complete solutions to the semester assignments.</p><ol><li>Trace linear search for a present and absent target.</li><li>Trace binary search and record low, high and middle.</li><li>Manually perform one bubble-sort pass.</li><li>Explain the difference between selection and bubble sort.</li></ol></section></main><footer>DSA Learning Hub | Python Foundations for Data Structures</footer></body></html>

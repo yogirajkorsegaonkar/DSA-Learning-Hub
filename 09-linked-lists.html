@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Module 09: Singly Linked List Foundations</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.7 Arial,sans-serif;background:#f4f7fb;color:#263238}header,footer{background:#17365d;color:white;padding:18px 5%}header a{color:white}.wrap{max-width:1050px;width:90%;margin:28px auto}.hero{background:linear-gradient(135deg,#17365d,#2874a6);color:white;padding:28px;border-radius:12px}.card{background:white;padding:23px;border-radius:10px;margin:18px 0;box-shadow:0 3px 12px #0001}h2{color:#17365d;border-bottom:2px solid #2874a6;padding-bottom:7px}h3{color:#2874a6}pre{background:#17212b;color:#eef5fc;padding:16px;border-radius:8px;overflow:auto;white-space:pre-wrap}.out{background:#eef5fc;color:#17212b}nav a{display:inline-block;margin:5px;padding:6px 10px;background:#e5eff8;border-radius:16px;color:#17365d;text-decoration:none}.note{background:#fff8e8;padding:12px;border-left:4px solid #d59b2b}li{margin:7px 0}small{color:#596b7a}@media(max-width:600px){.wrap{width:94%}.card{padding:17px}}</style></head><body><header><b>DSA Learning Hub</b> | <a href="index.html">All Modules</a></header><main class="wrap"><section class="hero"><small>PYTHON LEARNING MODULE 09 / 10</small><h1>Singly Linked List Foundations</h1><p>Nodes, references, traversal and dynamic collections</p><p><b>Related laboratory work:</b> Labs 5 and 6</p></section><nav><a href="#notes">Concepts</a><a href="#examples">Code examples</a><a href="#mistakes">Common mistakes</a><a href="#practice">Practice</a></nav><section class="card" id="notes"><h2>Explanation and Notes</h2><h3>Linked list</h3><p>A linked list is a sequence of nodes connected by references. Nodes need not be stored contiguously.</p><h3>Node structure</h3><p>A singly linked node stores data and a next reference. head points to the first node; the last node points to None.</p><h3>Traversal</h3><p>Start at head and follow next until current is None. Use a temporary reference so head is preserved.</p><h3>Insertion, deletion and search</h3><p>These operations modify or follow node references. Handle empty lists and changes to the first node carefully.</p></section><section class="card" id="examples"><h2>Illustrative Python Code</h2><p>Predict the output, then run each short example in a Python editor.</p><h3>Define a node</h3><pre><code>class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+first = Node(&quot;Asha&quot;)
+second = Node(&quot;Ravi&quot;)
+first.next = second
+print(first.data)
+print(first.next.data)</code></pre><p><b>Sample output</b></p><pre class="out">Asha
+Ravi</pre><h3>Traverse a chain</h3><pre><code>class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+head = Node(10)
+head.next = Node(20)
+head.next.next = Node(30)
+current = head
+while current is not None:
+    print(current.data)
+    current = current.next</code></pre><p><b>Sample output</b></p><pre class="out">10
+20
+30</pre><h3>Empty list check</h3><pre><code>head = None
+if head is None:
+    print(&quot;The list is empty&quot;)</code></pre><p><b>Sample output</b></p><pre class="out">The list is empty</pre></section><section class="card" id="mistakes"><h2>Common Mistakes to Avoid</h2><ul><li>Check indentation and spelling of Python keywords.</li><li>Remember that input() returns a string; convert it before numerical calculations.</li><li>Test empty collections and boundary cases.</li><li>Read the error message and inspect the indicated line.</li><li>Check for None before following a node reference.</li></ul><p class="note"><b>Study tip:</b> Trace each example manually with a small input before running it.</p></section><section class="card" id="practice"><h2>Practice Exercises</h2><p>These exercises develop prerequisite skills; they are not complete solutions to the semester assignments.</p><ol><li>Draw three nodes and label their next references and head.</li><li>Trace traversal of a four-node list.</li><li>Explain how head changes when the first node is removed.</li><li>Design a student node with roll number, name and next reference.</li></ol></section></main><footer>DSA Learning Hub | Python Foundations for Data Structures</footer></body></html>

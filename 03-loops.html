@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Module 03: Loops in Python</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.7 Arial,sans-serif;background:#f4f7fb;color:#263238}header,footer{background:#17365d;color:white;padding:18px 5%}header a{color:white}.wrap{max-width:1050px;width:90%;margin:28px auto}.hero{background:linear-gradient(135deg,#17365d,#2874a6);color:white;padding:28px;border-radius:12px}.card{background:white;padding:23px;border-radius:10px;margin:18px 0;box-shadow:0 3px 12px #0001}h2{color:#17365d;border-bottom:2px solid #2874a6;padding-bottom:7px}h3{color:#2874a6}pre{background:#17212b;color:#eef5fc;padding:16px;border-radius:8px;overflow:auto;white-space:pre-wrap}.out{background:#eef5fc;color:#17212b}nav a{display:inline-block;margin:5px;padding:6px 10px;background:#e5eff8;border-radius:16px;color:#17365d;text-decoration:none}.note{background:#fff8e8;padding:12px;border-left:4px solid #d59b2b}li{margin:7px 0}small{color:#596b7a}@media(max-width:600px){.wrap{width:94%}.card{padding:17px}}</style></head><body><header><b>DSA Learning Hub</b> | <a href="index.html">All Modules</a></header><main class="wrap"><section class="hero"><small>PYTHON LEARNING MODULE 03 / 10</small><h1>Loops in Python</h1><p>for, while, range, nested loops, break and continue</p><p><b>Related laboratory work:</b> Labs 1, 2, 3, 9, 10, 11</p></section><nav><a href="#notes">Concepts</a><a href="#examples">Code examples</a><a href="#mistakes">Common mistakes</a><a href="#practice">Practice</a></nav><section class="card" id="notes"><h2>Explanation and Notes</h2><h3>Why loops?</h3><p>Loops repeat instructions and are useful when processing multiple records.</p><h3>for and range</h3><p>A for loop visits each item in an iterable. range(start, stop, step) generates integer sequences; stop is excluded.</p><h3>while, break and continue</h3><p>while repeats while its condition is true. break exits a loop; continue skips to the next iteration. Update loop variables to avoid infinite loops.</p></section><section class="card" id="examples"><h2>Illustrative Python Code</h2><p>Predict the output, then run each short example in a Python editor.</p><h3>for loop</h3><pre><code>days = [&quot;Monday&quot;, &quot;Tuesday&quot;, &quot;Wednesday&quot;]
+for day in days:
+    print(day)</code></pre><p><b>Sample output</b></p><pre class="out">Monday
+Tuesday
+Wednesday</pre><h3>range()</h3><pre><code>for number in range(1, 6):
+    print(number)</code></pre><p><b>Sample output</b></p><pre class="out">1
+2
+3
+4
+5</pre><h3>while loop</h3><pre><code>count = 1
+while count &lt;= 3:
+    print(&quot;Attempt&quot;, count)
+    count += 1</code></pre><p><b>Sample output</b></p><pre class="out">Attempt 1
+Attempt 2
+Attempt 3</pre><h3>Nested loops</h3><pre><code>for row in range(1, 3):
+    for column in range(1, 3):
+        print(row, column)</code></pre><p><b>Sample output</b></p><pre class="out">1 1
+1 2
+2 1
+2 2</pre></section><section class="card" id="mistakes"><h2>Common Mistakes to Avoid</h2><ul><li>Check indentation and spelling of Python keywords.</li><li>Remember that input() returns a string; convert it before numerical calculations.</li><li>Test empty collections and boundary cases.</li><li>Read the error message and inspect the indicated line.</li></ul><p class="note"><b>Study tip:</b> Trace each example manually with a small input before running it.</p></section><section class="card" id="practice"><h2>Practice Exercises</h2><p>These exercises develop prerequisite skills; they are not complete solutions to the semester assignments.</p><ol><li>Read N numbers and calculate their total.</li><li>Count values in a list that exceed a threshold.</li><li>Use nested loops to display a multiplication table.</li></ol></section></main><footer>DSA Learning Hub | Python Foundations for Data Structures</footer></body></html>

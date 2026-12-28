@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Module 08: Stack and Queue Concepts</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.7 Arial,sans-serif;background:#f4f7fb;color:#263238}header,footer{background:#17365d;color:white;padding:18px 5%}header a{color:white}.wrap{max-width:1050px;width:90%;margin:28px auto}.hero{background:linear-gradient(135deg,#17365d,#2874a6);color:white;padding:28px;border-radius:12px}.card{background:white;padding:23px;border-radius:10px;margin:18px 0;box-shadow:0 3px 12px #0001}h2{color:#17365d;border-bottom:2px solid #2874a6;padding-bottom:7px}h3{color:#2874a6}pre{background:#17212b;color:#eef5fc;padding:16px;border-radius:8px;overflow:auto;white-space:pre-wrap}.out{background:#eef5fc;color:#17212b}nav a{display:inline-block;margin:5px;padding:6px 10px;background:#e5eff8;border-radius:16px;color:#17365d;text-decoration:none}.note{background:#fff8e8;padding:12px;border-left:4px solid #d59b2b}li{margin:7px 0}small{color:#596b7a}@media(max-width:600px){.wrap{width:94%}.card{padding:17px}}</style></head><body><header><b>DSA Learning Hub</b> | <a href="index.html">All Modules</a></header><main class="wrap"><section class="hero"><small>PYTHON LEARNING MODULE 08 / 10</small><h1>Stack and Queue Concepts</h1><p>LIFO, FIFO and collection operations</p><p><b>Related laboratory work:</b> Labs 4 and 6</p></section><nav><a href="#notes">Concepts</a><a href="#examples">Code examples</a><a href="#mistakes">Common mistakes</a><a href="#practice">Practice</a></nav><section class="card" id="notes"><h2>Explanation and Notes</h2><h3>Abstract data types</h3><p>An abstract data type describes operations and behaviour, independent of implementation.</p><h3>Stack: LIFO</h3><p>Last In, First Out. Typical operations are push, pop, peek and is_empty.</p><h3>Queue: FIFO</h3><p>First In, First Out. Typical operations are enqueue, dequeue, front and is_empty.</p><h3>Expression notation</h3><p>Infix places an operator between operands (A + B); postfix places it after operands (A B +). A stack can help process operators and parentheses.</p></section><section class="card" id="examples"><h2>Illustrative Python Code</h2><p>Predict the output, then run each short example in a Python editor.</p><h3>Stack operations</h3><pre><code>stack = []
+stack.append(&quot;Book A&quot;)
+stack.append(&quot;Book B&quot;)
+stack.append(&quot;Book C&quot;)
+print(&quot;Top:&quot;, stack[-1])
+removed = stack.pop()
+print(&quot;Removed:&quot;, removed)
+print(&quot;Stack:&quot;, stack)</code></pre><p><b>Sample output</b></p><pre class="out">Top: Book C
+Removed: Book C
+Stack: [&#x27;Book A&#x27;, &#x27;Book B&#x27;]</pre><h3>Safe pop</h3><pre><code>stack = [10, 20]
+if len(stack) == 0:
+    print(&quot;Stack is empty&quot;)
+else:
+    print(&quot;Removed:&quot;, stack.pop())</code></pre><p><b>Sample output</b></p><pre class="out">Removed: 20</pre><h3>Queue idea</h3><pre><code>queue = []
+queue.append(&quot;First&quot;)
+queue.append(&quot;Second&quot;)
+if queue:
+    served = queue.pop(0)
+    print(&quot;Served:&quot;, served)
+print(queue)</code></pre><p><b>Sample output</b></p><pre class="out">Served: First
+[&#x27;Second&#x27;]</pre></section><section class="card" id="mistakes"><h2>Common Mistakes to Avoid</h2><ul><li>Check indentation and spelling of Python keywords.</li><li>Remember that input() returns a string; convert it before numerical calculations.</li><li>Test empty collections and boundary cases.</li><li>Read the error message and inspect the indicated line.</li><li>Check that a stack or queue is not empty before removing an item.</li></ul><p class="note"><b>Study tip:</b> Trace each example manually with a small input before running it.</p></section><section class="card" id="practice"><h2>Practice Exercises</h2><p>These exercises develop prerequisite skills; they are not complete solutions to the semester assignments.</p><ol><li>Trace a stack after push and pop operations.</li><li>Identify the top element after several operations.</li><li>Trace a queue after enqueue and dequeue operations.</li><li>Write infix and postfix forms of simple expressions.</li></ol></section></main><footer>DSA Learning Hub | Python Foundations for Data Structures</footer></body></html>
